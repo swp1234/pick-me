@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pick-me-v4-bridge225-viral1';
+const CACHE_NAME = 'pick-me-v5-bridge225-viral1';
 const urlsToCache = [
   './',
   './index.html',
